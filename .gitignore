@@ -1,0 +1,30 @@
+# Mac
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Data & outputs
+data/
+input/
+raw_data/
+processed_data/
+outputs/
+*.csv
+*.xlsx
+*.xls
+*.zip
+
+# Secrets
+auth.json
+*token*
+*key*
+*secret*
